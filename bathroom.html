@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bathroom Décor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- [web:1][web:2][web:3] -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Livora</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="roomsDropdown" role="button" data-bs-toggle="dropdown">
+              Rooms
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="livingroom.html">Living Room</a></li>
+              <li><a class="dropdown-item" href="balcony.html">Balcony</a></li>
+              <li><a class="dropdown-item" href="bedroom.html">Bedroom</a></li>
+              <li><a class="dropdown-item" href="kitchen.html">Kitchen</a></li>
+              <li><a class="dropdown-item" href="bathroom.html">Bathroom</a></li>
+              <li><a class="dropdown-item" href="office.html">Office</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link position-relative" href="cart.html">
+              Cart
+              <span class="badge bg-warning text-dark ms-1" id="cart-count-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <main class="container my-5">
+
+
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Bathroom Essentials</h2>
+      <div class="row g-4">
+
+     
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/15/e2/62/15e262ce1d186725bd2bb5488c6d9891.jpg" class="card-img-top" alt="Bathroom rug">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Soft Cotton Bathroom Rug</h5>
+              <p class="card-text">Absorbent rug to keep your bathroom floor dry.</p>
+              <p class="fw-bold mb-2">₹899</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-ess1"
+                data-name="Soft Cotton Bathroom Rug"
+                data-price="899"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/1f/d3/de/1fd3de84b41657c3c2818da86513a899.jpg" class="card-img-top" alt="Patterned bathroom rug">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Patterned Bathroom Rug</h5>
+              <p class="card-text">Non-slip rug with subtle geometric design.</p>
+              <p class="fw-bold mb-2">₹1,099</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-ess2"
+                data-name="Patterned Bathroom Rug"
+                data-price="1099"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/02/01/43/020143db950cc0fe531915db99fd1455.jpg" class="card-img-top" alt="Shower curtain">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Waterproof Shower Curtain</h5>
+              <p class="card-text">Mildew-resistant curtain with simple modern print.</p>
+              <p class="fw-bold mb-2">₹1,299</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-ess3"
+                data-name="Waterproof Shower Curtain"
+                data-price="1299"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+ 
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Vanity Tables with Mirror</h2>
+      <div class="row g-4">
+
+     
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/b9/f6/de/b9f6de2266ef7967c168fa88d103c670.jpg" class="card-img-top" alt="Compact vanity table">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Compact Vanity Table</h5>
+              <p class="card-text">Space-saving vanity with storage drawer and mirror.</p>
+              <p class="fw-bold mb-2">₹8,499</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-vanity1"
+                data-name="Compact Vanity Table"
+                data-price="8499"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/29/0f/26/290f26154e7cbd131ed55920eccf841a.jpg" class="card-img-top" alt="Vanity with round mirror">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Vanity with Round Mirror</h5>
+              <p class="card-text">Minimal vanity unit with round mirror and open shelves.</p>
+              <p class="fw-bold mb-2">₹9,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-vanity2"
+                data-name="Vanity with Round Mirror"
+                data-price="9999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+     
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/a5/df/1c/a5df1c34e20c1738e4081fad8ee98699.jpg" class="card-img-top" alt="Storage vanity">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Storage Vanity Unit</h5>
+              <p class="card-text">Vanity with cabinet space for towels and toiletries.</p>
+              <p class="fw-bold mb-2">₹11,499</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-vanity3"
+                data-name="Storage Vanity Unit"
+                data-price="11499"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Bathroom Decorations</h2>
+      <div class="row g-4">
+
+ 
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/ba/66/bb/ba66bbbe803334ce72ce8c212c2ad0bb.jpg" class="card-img-top" alt="Mirror lights">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">LED Mirror Lights</h5>
+              <p class="card-text">Warm LED strip lights to frame your bathroom mirror.</p>
+              <p class="fw-bold mb-2">₹2,299</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-decor1"
+                data-name="LED Mirror Lights"
+                data-price="2299"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/fd/36/38/fd3638928816cd21b663f4ba62ccb6d9.jpg" class="card-img-top" alt="Small plant in bathroom">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Wall hanging</h5>
+              <p class="card-text">Small hangings to freshen up the space.</p>
+              <p class="fw-bold mb-2">₹599</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-decor2"
+                data-name="Wall hanging decor"
+                data-price="599"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+    
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/c2/7d/f0/c27df0a566fed4cd6c9b8eb3c9124dae.jpg" class="card-img-top" alt="Decor plant">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Mini Artificial Plant Set</h5>
+              <p class="card-text">Set of 3 mini plants for shelves or vanity tops.</p>
+              <p class="fw-bold mb-2">₹799</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bath-decor3"
+                data-name="Mini Artificial Plant Set"
+                data-price="799"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-4 text-center text-muted border-top">
+    <small> @2025 Livora | 
+        E-mail : livora@homedecor.com | 
+        Contact No. : +91 9876543210
+    </small>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> <!-- [web:1][web:2][web:6] -->
+  <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kitchen Décor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- [web:1][web:2] -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Livora</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="roomsDropdown" role="button" data-bs-toggle="dropdown">
+              Rooms
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="livingroom.html">Living Room</a></li>
+              <li><a class="dropdown-item" href="balcony.html">Balcony</a></li>
+              <li><a class="dropdown-item" href="bedroom.html">Bedroom</a></li>
+              <li><a class="dropdown-item" href="kitchen.html">Kitchen</a></li>
+              <li><a class="dropdown-item" href="bathroom.html">Bathroom</a></li>
+              <li><a class="dropdown-item" href="office.html">Office</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link position-relative" href="cart.html">
+              Cart
+              <span class="badge bg-warning text-dark ms-1" id="cart-count-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <main class="container my-5">
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Dining Tables</h2>
+      <div class="row g-4">
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/c3/f1/15/c3f11522c49143643e41d09fdef88dc0.jpg" class="card-img-top" alt="Wooden dining table">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Solid Wood Dining Table</h5>
+              <p class="card-text">4-seater dining table perfect for compact kitchens.</p>
+              <p class="fw-bold mb-2">₹14,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-dt1"
+                data-name="Solid Wood Dining Table"
+                data-price="14999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/45/43/ff/4543ffdd8e17b16a47926ef9c3e91e6b.jpg" class="card-img-top" alt="Round dining table">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Round Dining Set</h5>
+              <p class="card-text">Compact round table with 2 matching chairs.</p>
+              <p class="fw-bold mb-2">₹10,499</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-dt2"
+                data-name="Round Dining Set"
+                data-price="10499"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/c7/f0/58/c7f058779be9a0abe1d174f7ddd583e4.jpg" class="card-img-top" alt="Extendable dining table">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Extendable Dining Table</h5>
+              <p class="card-text">Space-saving table that extends for guests.</p>
+              <p class="fw-bold mb-2">₹18,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-dt3"
+                data-name="Extendable Dining Table"
+                data-price="18999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Wall Hangings for Kitchen</h2>
+      <div class="row g-4">
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/51/1a/9e/511a9e76334a24ee78cd6ec1b20c6f9d.jpg" class="card-img-top" alt="Kitchen quote frame">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Kitchen Quote Frame</h5>
+              <p class="card-text">Framed typography print for a cozy kitchen vibe.</p>
+              <p class="fw-bold mb-2">₹1,299</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-wh1"
+                data-name="Kitchen Quote Frame"
+                data-price="1299"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/51/fb/36/51fb36b3fa50ada68781cecd4e4c8f3f.jpg" class="card-img-top" alt="Spice rack wall shelf">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Spice Rack Wall Shelf</h5>
+              <p class="card-text">Wall-mounted shelf to display spices and jars.</p>
+              <p class="fw-bold mb-2">₹1,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-wh2"
+                data-name="Spice Rack Wall Shelf"
+                data-price="1999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/08/fe/c5/08fec53450912baa5d58bd7635a2a86c.jpg" class="card-img-top" alt="Hanging utensil rack">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Hanging Utensil Rack</h5>
+              <p class="card-text">Metal rack with hooks for mugs and utensils.</p>
+              <p class="fw-bold mb-2">₹1,599</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-wh3"
+                data-name="Hanging Utensil Rack"
+                data-price="1599"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Kitchen Rugs</h2>
+      <div class="row g-4">
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/d2/54/96/d25496842d378e8453d662c0b80f7871.jpg" class="card-img-top" alt="Anti-fatigue kitchen mat">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Anti-Fatigue Kitchen Mat</h5>
+              <p class="card-text">Soft foam mat for comfortable standing near the sink.</p>
+              <p class="fw-bold mb-2">₹899</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-rug1"
+                data-name="Anti-Fatigue Kitchen Mat"
+                data-price="899"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/26/1d/ce/261dcedd551495cc49be4a2b86057119.jpg" class="card-img-top" alt="Runner rug">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Patterned Runner Rug</h5>
+              <p class="card-text">Long rug ideal for galley kitchens and corridors.</p>
+              <p class="fw-bold mb-2">₹1,299</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-rug2"
+                data-name="Patterned Runner Rug"
+                data-price="1299"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/b5/88/dd/b588ddce4fe456ab8fce6b7e4ea3f078.jpg" class="card-img-top" alt="Washable rug">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Washable Cotton Rug</h5>
+              <p class="card-text">Easy-to-clean rug for under the dining area.</p>
+              <p class="fw-bold mb-2">₹1,099</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="kit-rug3"
+                data-name="Washable Cotton Rug"
+                data-price="1099"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-4 text-center text-muted border-top">
+    <small> @2025 Livora | 
+        E-mail : livora@homedecor.com | 
+        Contact No. : +91 9876543210
+    </small>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> <!-- [web:1][web:2] -->
+  <script src="scripts.js"></script>
+</body>
+</html>

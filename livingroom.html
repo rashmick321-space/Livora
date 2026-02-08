@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Living Room Décor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Livora</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="roomsDropdown" role="button" data-bs-toggle="dropdown">
+              Rooms
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="livingroom.html">Living Room</a></li>
+              <li><a class="dropdown-item" href="balcony.html">Balcony</a></li>
+              <li><a class="dropdown-item" href="bedroom.html">Bedroom</a></li>
+              <li><a class="dropdown-item" href="kitchen.html">Kitchen</a></li>
+              <li><a class="dropdown-item" href="bathroom.html">Bathroom</a></li>
+              <li><a class="dropdown-item" href="office.html">Office</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link position-relative" href="cart.html">
+              Cart
+              <span class="badge bg-warning text-dark ms-1" id="cart-count-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+
+    
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Sofas</h2>
+      <div class="row g-4">
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/54/8b/a1/548ba1aad82694d768175fe0bb1fbbea.jpg" class="card-img-top" alt="Modern sofa">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Modern Grey Sofa</h5>
+              <p class="card-text">Comfortable 3-seater sofa with neutral fabric.</p>
+              <p class="fw-bold mb-2">₹24,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="sofa1"
+                data-name="Modern Grey Sofa"
+                data-price="24999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/bb/e6/94/bbe694b229fb6d97de128960413619c6.jpg" class="card-img-top" alt="Fabric sofa">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Beige Fabric Sofa</h5>
+              <p class="card-text">Soft fabric recliner sofa ideal for cozy living rooms.</p>
+              <p class="fw-bold mb-2">₹19,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="sofa2"
+                data-name="Beige Fabric Sofa"
+                data-price="19999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/90/ee/50/90ee50a340fbb206252f18f9ddefe303.jpg" class="card-img-top" alt="L-shaped sofa">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">L-Shaped Corner Sofa</h5>
+              <p class="card-text">Space-saving leather sofa with chaise lounge.</p>
+              <p class="fw-bold mb-2">₹29,499</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="sofa3"
+                data-name="L-Shaped Corner Sofa"
+                data-price="29499"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Tables</h2>
+      <div class="row g-4">
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/95/71/13/957113d7ff7984e237706a5bbb0b372e.jpg" class="card-img-top" alt="Coffee table">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Wooden Coffee Table</h5>
+              <p class="card-text">Minimal coffee table for books and plants.</p>
+              <p class="fw-bold mb-2">₹7,499</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="table1"
+                data-name="Wooden Coffee Table"
+                data-price="7499"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/43/9d/23/439d23e8f534833a6e6a2e6f49b790e7.jpg" class="card-img-top" alt="Side table">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Round White Granite Table</h5>
+              <p class="card-text">Compact table for lamps or décor.</p>
+              <p class="fw-bold mb-2">₹4,299</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="table2"
+                data-name="Round White Granite Table"
+                data-price="4299"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/f2/8a/dc/f28adc547973f188884501800ec7183c.jpg" class="card-img-top" alt="TV unit">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Round glass table</h5>
+              <p class="card-text">Round toughened glass table for modern living.</p>
+              <p class="fw-bold mb-2">₹11,999</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="table3"
+                data-name="Round glass table"
+                data-price="11999"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Decorative Items</h2>
+      <div class="row g-4">
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/66/fe/d6/66fed6b30e7d4c7dfe7f14fda1ce833f.jpg" class="card-img-top" alt="Wall art">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Abstract Wall Art</h5>
+              <p class="card-text">Framed art for your wall.</p>
+              <p class="fw-bold mb-2">₹3,299</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="decor1"
+                data-name="Abstract Wall Art"
+                data-price="3299"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+ 
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/7e/71/26/7e7126509c9d8133c34aebf9e09bc62a.jpg" class="card-img-top" alt="Decorative vase">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Ceramic Floor Vase</h5>
+              <p class="card-text">Tall ceramic vase for flowers or dried stems.</p>
+              <p class="fw-bold mb-2">₹1,899</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="decor2"
+                data-name="Ceramic Floor Vase"
+                data-price="1899"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+     
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/40/ab/85/40ab85bdbcb33244bb6ddfa64680bef4.jpg" class="card-img-top" alt="Wall hanging">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Clock</h5>
+              <p class="card-text">Boho-style clock for accent walls.</p>
+              <p class="fw-bold mb-2">₹1,499</p>
+              <button
+                class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="decor3"
+                data-name="Clock"
+                data-price="1499"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-4 text-center text-muted border-top">
+    <small> @2025 Livora | 
+        E-mail : livora@homedecor.com | 
+        Contact No. : +91 9876543210
+    </small>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

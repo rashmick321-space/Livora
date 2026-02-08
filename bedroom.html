@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bedroom Décor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Livora</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="roomsDropdown" role="button" data-bs-toggle="dropdown">
+              Rooms
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="livingroom.html">Living Room</a></li>
+              <li><a class="dropdown-item" href="balcony.html">Balcony</a></li>
+              <li><a class="dropdown-item" href="bedroom.html">Bedroom</a></li>
+              <li><a class="dropdown-item" href="kitchen.html">Kitchen</a></li>
+              <li><a class="dropdown-item" href="bathroom.html">Bathroom</a></li>
+              <li><a class="dropdown-item" href="office.html">Office</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link position-relative" href="cart.html">
+              Cart
+              <span class="badge bg-warning text-dark ms-1" id="cart-count-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+
+   
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Beds</h2>
+      <div class="row g-4">
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/4d/69/f6/4d69f6f39e8d052b33797d72d79c2112.jpg" class="card-img-top" alt="Queen bed">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Queen Bed Frame</h5>
+              <p class="card-text">Wooden frame with storage drawers.</p>
+              <p class="fw-bold mb-2">₹29,999</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bed1"
+                data-name="Queen Bed Frame"
+                data-price="29999">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/d9/ea/d2/d9ead2f661adff3986d1f7516d9bc49d.jpg" class="card-img-top" alt="King bed">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">King Bed Frame</h5>
+              <p class="card-text">Spacious king-size bed with padded headboard.</p>
+              <p class="fw-bold mb-2">₹39,999</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bed2"
+                data-name="King Bed Frame"
+                data-price="39999">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+    
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/00/38/1e/00381ec912ee7861a316a6275d08d2db.jpg" class="card-img-top" alt="Single bed">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Single Bed Frame</h5>
+              <p class="card-text">Compact single bed suitable for guest rooms.</p>
+              <p class="fw-bold mb-2">₹18,499</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="bed3"
+                data-name="Single Bed Frame"
+                data-price="18499">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+ 
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Bedside & Vanity Tables</h2>
+      <div class="row g-4">
+
+     
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/60/52/8b/60528b0703dd43c7a4f811fdeb37183f.jpg" class="card-img-top" alt="Bedside table and lamp">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Bedside Table</h5>
+              <p class="card-text">Compact bedside table with a drawer and shelf.</p>
+              <p class="fw-bold mb-2">₹4,499</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="table1"
+                data-name="Bedside Table"
+                data-price="4499">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/25/fb/68/25fb6872c61f52004ad7a2f2c2780698.jpg" class="card-img-top" alt="Vanity table with mirror">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Vanity Table with Mirror</h5>
+              <p class="card-text">Elegant vanity with large mirror and storage for makeup.</p>
+              <p class="fw-bold mb-2">₹14,999</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="table2"
+                data-name="Vanity Table with Mirror"
+                data-price="14999">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/47/e6/31/47e631e09513ce1789958303b2e6e6e9.jpg" class="card-img-top" alt="Small vanity set">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Compact Vanity Set</h5>
+              <p class="card-text">Set of stools for the vanity.</p>
+              <p class="fw-bold mb-2">₹11,499</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="table3"
+                data-name="Compact Vanity Set"
+                data-price="11499">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+ 
+    <section class="mb-5">
+      <h2 class="section-title mb-4">Decorative Items</h2>
+      <div class="row g-4">
+
+        
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/8d/98/34/8d98342f4c03e351a32cefa26568e3eb.jpg" class="card-img-top" alt="Bedside lamp">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Bedside Lamp</h5>
+              <p class="card-text">Warm light lamp for night reading.</p>
+              <p class="fw-bold mb-2">₹1,899</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="decor1"
+                data-name="Bedside Lamp"
+                data-price="1899">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/736x/c6/0e/d6/c60ed637c6b11d902615d93eb462c361.jpg" class="card-img-top" alt="Bedroom wall art">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Framed Wall Art</h5>
+              <p class="card-text">Set of 3 calming prints for bedroom walls.</p>
+              <p class="fw-bold mb-2">₹2,499</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="decor2"
+                data-name="Framed Wall Art"
+                data-price="2499">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-4">
+          <div class="card h-100 product-card">
+            <img src="https://i.pinimg.com/1200x/2a/4c/e2/2a4ce267c61428acdafd3b2516fc0c80.jpg" class="card-img-top" alt="Wall stickers">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Wardrobe Wall Stickers</h5>
+              <p class="card-text">Peel-and-stick decals to style wardrobes and doors.</p>
+              <p class="fw-bold mb-2">₹799</p>
+              <button class="btn btn-outline-primary mt-auto add-to-cart-btn"
+                data-id="decor3"
+                data-name="Wardrobe Wall Stickers"
+                data-price="799">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-4 text-center text-muted border-top">
+    <small> @2025 Livora | 
+        E-mail : livora@homedecor.com | 
+        Contact No. : +91 9876543210
+    </small>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

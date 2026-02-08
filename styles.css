@@ -1,0 +1,221 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.58),
+      rgba(255, 255, 255, 0.58)
+    ),
+    url("https://static.vecteezy.com/system/resources/thumbnails/060/109/857/small/delicate-spring-blossom-on-muted-background-free-photo.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  color: #111;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1100;
+
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  color: #111 !important;
+}
+
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+  color: #111 !important;
+}
+
+
+main,
+.hero-section {
+  padding-top: 80px;
+}
+
+
+.hero-section {
+  min-height: 100vh;
+  padding: 4rem 2rem;
+
+  background: rgba(255, 255, 255, 0.22); 
+  border-radius: 22px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+
+  color: #111;
+}
+
+
+.hero-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #111;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  opacity: 0.9;
+  color: #222;
+}
+
+
+.section-title {
+  font-weight: 700;        
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 2 rem;         
+  color: #111;
+}
+
+
+#rooms {
+  margin-top: 0;
+  padding-top: 2rem;
+}
+
+
+.room-card,
+.product-card {
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(46, 46, 46, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card img,
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.room-card:hover,
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.product-card .card-body {
+  padding: 1.1rem 1.3rem 1.3rem;
+  color: #111;
+}
+
+
+#cart-table-body td {
+  vertical-align: middle;
+  color: #111;
+}
+
+#cart-count-badge {
+  min-width: 24px;
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+}
+
+
+footer {
+  background-color: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+footer,
+footer small {
+  color: #fff !important;
+}
+
+
+.dropdown-menu .dropdown-item {
+  color: #111;
+}
+
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+  color: white !important;
+}
+
+.navbar-brand {
+  color: white !important;
+}
+
+.dropdown-menu .dropdown-item {
+  color: black;
+}
+
+footer,
+footer small {
+  color: white !important;
+}
+
+.thankyou-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.58),
+      rgba(255, 255, 255, 0.58)
+    ),
+    url("https://static.vecteezy.com/system/resources/thumbnails/060/109/857/small/delicate-spring-blossom-on-muted-background-free-photo.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.thankyou-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.thankyou-logo {
+  width: 200px;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+.thankyou-content h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.thankyou-content p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+
+.navbar-brand img {
+  object-fit: contain;
+}
