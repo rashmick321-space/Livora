@@ -129,5 +129,3 @@ This project helped me learn:
 Computer Science Student
 
 ---
-
-If you want, I can also create a short GitHub repo description and tags to make the repo look more professional.
